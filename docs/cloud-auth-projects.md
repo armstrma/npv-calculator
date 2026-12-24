@@ -21,7 +21,7 @@ The anon key is safe to expose in the browser only when row-level security polic
 
 ## Database Schema
 
-This schema is also checked in at `supabase/migrations/20260523000000_create_user_projects.sql`. Run the SQL in the Supabase SQL editor or apply the migration through the Supabase connector.
+This schema is also checked in at `supabase/migrations/20260523063355_create_user_projects.sql`. See `supabase/migrations/README.md` for how to add and apply migrations without the repo and production drifting apart.
 
 ```sql
 create table if not exists public.user_projects (
